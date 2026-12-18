@@ -1,0 +1,32 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Generated vector database storage
+qdrant_storage/
+
+# Uploaded documents and generated data
+uploads/
+data/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
